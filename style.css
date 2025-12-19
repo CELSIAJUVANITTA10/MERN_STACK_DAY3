@@ -1,0 +1,33 @@
+/* .rect1{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    padding:10px;
+    position:static;
+}
+.rect2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    padding:10px;
+    position:static;
+}
+.rect3{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    padding:10px;
+    position:static;
+} */
+/* .container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+} */
+.container{
+    display: grid;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
